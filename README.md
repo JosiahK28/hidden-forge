@@ -1,21 +1,13 @@
 # The Hidden Forge
 
-A five-page static site. Hand-written HTML, CSS and JavaScript. No framework, no build step, no backend.
+Folded into josiahkoplick.com (2026-12-08); only the home pointer and the owner-only pages remain. A static site. Hand-written HTML, CSS and JavaScript. No framework, no build step, no backend.
 
 ## Files
 
 ```
-index.html        Home
-creed.html        The Chimera Creed + Creed Audit
-lab.html          Strike the Anvil + Red Pill Decoder
-manifesto.html    Chapter excerpts + insight drawer
-journal.html      The record — filter, add, delete, export
+index.html        Home: points to josiahkoplick.com (the public writing moved there 2026-12-08)
 css/style.css     Design system (all pages)
 js/store.js       localStorage journal store (all pages)
-js/creed.js       Audit statements, scoring, verdicts
-js/lab.js         Anvil ritual + decoder phrase map
-js/manifesto.js   Click-to-capture excerpts
-js/journal.js     Journal rendering and filtering
 vault.html        Private vault dashboard (owner only, not in nav)
 js/vault.js       Vault dashboard rendering
 third-brain.html  Private Third Brain map (owner only, in nav)
